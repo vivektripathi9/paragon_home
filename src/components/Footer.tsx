@@ -18,7 +18,7 @@ const legalLinks = [
 export default function Footer() {
   return (
     <footer className="footer-section relative z-[1] w-full section-edge-overlap overflow-hidden bg-[#000C22] pb-0">
-      <div className="footer-bg max-[767px]:hidden" aria-hidden>
+      <div className="footer-bg" aria-hidden>
         <img
           src="/icons/footer-bg.svg"
           alt=""
@@ -26,6 +26,28 @@ export default function Footer() {
           height={884}
           className="footer-bg__img max-w-none"
         />
+      </div>
+
+      <div className="footer-bg-mobile-fill" aria-hidden>
+        <img
+          src="/icons/footer-bg-mobile.png"
+          alt=""
+          width={402}
+          height={1480}
+          className="footer-bg-mobile-fill__img max-w-none"
+        />
+      </div>
+
+      <div className="footer-bg-mobile" aria-hidden>
+        <div className="footer-bg-mobile__layer">
+          <img
+            src="/footer-decor-mobile.png"
+            alt=""
+            width={209}
+            height={581}
+            className="h-[581px] w-[209px] max-w-none"
+          />
+        </div>
       </div>
 
       <div className="footer-shell relative z-[2] mx-auto w-full min-w-0 max-w-[1440px] overflow-x-hidden max-[767px]:max-w-[402px] max-[767px]:px-5 max-[767px]:pb-8">
